@@ -1,9 +1,9 @@
 {
-  "version": "2.2.1",
+  "version": "2.2.2",
   "min_runtime_version": 1,
-  "exe_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/download/v2.2.1/DeltaForceAutoSale.exe",
-  "exe_sha256": "ad1c416472e03268eead9b051ff8b4f8bdfee35974ecad94c94600f251237713",
-  "exe_size": 33472512,
-  "full_release_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/tag/v2.2.1",
-  "notes": "1. 修复自动更新 os error 10053 连接中止与私有源 404 问题，支持 Windows 系统代理、jsDelivr CDN 与多镜像自动容灾\n2. 统一四种仓库扫描模式逐排渐进前锋动效与识别流水线\n3. 修复重新框选后主窗口恢复原位与置顶状态\n4. 优化贴图层三态可点击保护胶囊按钮，补全内置 136 项默认模板"
+  "exe_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/download/v2.2.2/DeltaForceAutoSale.exe",
+  "exe_sha256": "1d613f63d862ef40ec4e9bd161cc5a2eddc51c76a69b5c4eb7b1eb721314de98",
+  "exe_size": 33509888,
+  "full_release_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/tag/v2.2.2",
+  "notes": "1. 修复多格装备（4×4护甲、3×3背包等）与密集弹药格切分误差，新增第二行弹种型号精准区分（M61/M62、SNB/BT、.300四弹种等）\n2. 升级贴图层为 60FPS 严格匀速扫描光束（1.45s），提前识出的物品框待光束掠过后再丝滑点亮\n3. 品级展示改为多切面宝石图标 + 纯单字（红/金/紫/蓝/绿/白），彻底移除自造修饰词\n4. 鼠标移动改为恒定物理速度（2K 全对角线 0.54s，约 5440 px/s，近快远慢 + 45ms 短距跨帧保护）"
 }
