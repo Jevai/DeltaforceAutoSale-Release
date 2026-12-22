@@ -1,9 +1,9 @@
 {
-  "version": "2.2.2",
+  "version": "2.2.3",
   "min_runtime_version": 1,
-  "exe_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/download/v2.2.2/DeltaForceAutoSale.exe",
-  "exe_sha256": "1d613f63d862ef40ec4e9bd161cc5a2eddc51c76a69b5c4eb7b1eb721314de98",
-  "exe_size": 33509888,
-  "full_release_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/tag/v2.2.2",
-  "notes": "1. 修复多格装备（4×4护甲、3×3背包等）与密集弹药格切分误差，新增第二行弹种型号精准区分（M61/M62、SNB/BT、.300四弹种等）\n2. 升级贴图层为 60FPS 严格匀速扫描光束（1.45s），提前识出的物品框待光束掠过后再丝滑点亮\n3. 品级展示改为多切面宝石图标 + 纯单字（红/金/紫/蓝/绿/白），彻底移除自造修饰词\n4. 鼠标移动改为恒定物理速度（2K 全对角线 0.54s，约 5440 px/s，近快远慢 + 45ms 短距跨帧保护）"
+  "exe_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/download/v2.2.3/DeltaForceAutoSale.exe",
+  "exe_sha256": "9398c06d004157522dff83d518cddf4e99fc8914fb5981ec3bb4e16600a42a9c",
+  "exe_size": 33508352,
+  "full_release_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/tag/v2.2.3",
+  "notes": "1. 修复多格装备（4×4护甲、3×3背包等）与密集弹药格切分误差，新增第二行弹种型号精准区分（M61/M62、SNB/BT、.300四弹种等）\n2. 升级贴图层为 60FPS 严格匀速扫描光束（1.45s），提前识出的物品框待光束掠过后再丝滑点亮\n3. 品级展示简化为纯单字文字（红/金/紫/蓝/绿/白），移除分类旁装饰图标与自造修饰词\n4. 鼠标移动改为恒定物理速度（2K 全对角线 0.54s，约 5440 px/s，近快远慢 + 45ms 短距跨帧保护）"
 }
