@@ -1,0 +1,9 @@
+{
+  "version": "2.2.1",
+  "min_runtime_version": 1,
+  "exe_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/download/v2.2.1/DeltaForceAutoSale.exe",
+  "exe_sha256": "ad1c416472e03268eead9b051ff8b4f8bdfee35974ecad94c94600f251237713",
+  "exe_size": 33472512,
+  "full_release_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/tag/v2.2.1",
+  "notes": "1. 修复自动更新 os error 10053 连接中止与私有源 404 问题，支持 Windows 系统代理、jsDelivr CDN 与多镜像自动容灾\n2. 统一四种仓库扫描模式逐排渐进前锋动效与识别流水线\n3. 修复重新框选后主窗口恢复原位与置顶状态\n4. 优化贴图层三态可点击保护胶囊按钮，补全内置 136 项默认模板"
+}
