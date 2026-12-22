@@ -1,9 +1,9 @@
 {
-  "version": "2.2.3",
+  "version": "2.2.4",
   "min_runtime_version": 1,
-  "exe_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/download/v2.2.3/DeltaForceAutoSale.exe",
-  "exe_sha256": "9398c06d004157522dff83d518cddf4e99fc8914fb5981ec3bb4e16600a42a9c",
-  "exe_size": 33508352,
-  "full_release_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/tag/v2.2.3",
-  "notes": "1. 修复多格装备（4×4护甲、3×3背包等）与密集弹药格切分误差，新增第二行弹种型号精准区分（M61/M62、SNB/BT、.300四弹种等）\n2. 升级贴图层为 60FPS 严格匀速扫描光束（1.45s），提前识出的物品框待光束掠过后再丝滑点亮\n3. 品级展示简化为纯单字文字（红/金/紫/蓝/绿/白），移除分类旁装饰图标与自造修饰词\n4. 鼠标移动改为恒定物理速度（2K 全对角线 0.54s，约 5440 px/s，近快远慢 + 45ms 短距跨帧保护）"
+  "exe_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/download/v2.2.4/DeltaForceAutoSale.exe",
+  "exe_sha256": "064f7f60b94a7c7f333a4813c8768513d58704bbe8e07d05816f2b656ea6d479",
+  "exe_size": 33546240,
+  "full_release_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/tag/v2.2.4",
+  "notes": "1. 修复 2K 实机全外框下 4×4 红甲（特里克MAS2.0装甲、金刚防弹衣）切分，完美锁死完整 4×4 框选且不误吞相邻小件\n2. 升级 60FPS 单向自顶向下多轮匀速扫描光束：本轮已扫过才识出的物品顺延至第二轮向下扫过时再点亮，绝不在光束背后突兀跳出\n3. 统一贴图层「立即扫描 / 滚轮重扫」与售卖页扫描逻辑（均展示 +保护 / 已保护 交互按钮），售卖页精简统一为「扫描并出售」\n4. 物品页扫描简化为单按钮「详细扫描仓库」（悬停显示详细说明），新增「品级 × 类型」双层正交筛选与短名/官方全名搜索\n5. 记录页在账本卡片与明细列表中为所有匹配到物品库的物品同步展示高清缩略图"
 }
