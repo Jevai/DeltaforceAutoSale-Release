@@ -1,9 +1,9 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.5",
   "min_runtime_version": 1,
-  "exe_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/download/v2.2.4/DeltaForceAutoSale.exe",
-  "exe_sha256": "064f7f60b94a7c7f333a4813c8768513d58704bbe8e07d05816f2b656ea6d479",
-  "exe_size": 33546240,
-  "full_release_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/tag/v2.2.4",
-  "notes": "1. 修复 2K 实机全外框下 4×4 红甲（特里克MAS2.0装甲、金刚防弹衣）切分，完美锁死完整 4×4 框选且不误吞相邻小件\n2. 升级 60FPS 单向自顶向下多轮匀速扫描光束：本轮已扫过才识出的物品顺延至第二轮向下扫过时再点亮，绝不在光束背后突兀跳出\n3. 统一贴图层「立即扫描 / 滚轮重扫」与售卖页扫描逻辑（均展示 +保护 / 已保护 交互按钮），售卖页精简统一为「扫描并出售」\n4. 物品页扫描简化为单按钮「详细扫描仓库」（悬停显示详细说明），新增「品级 × 类型」双层正交筛选与短名/官方全名搜索\n5. 记录页在账本卡片与明细列表中为所有匹配到物品库的物品同步展示高清缩略图"
+  "exe_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/download/v2.2.5/DeltaForceAutoSale.exe",
+  "exe_sha256": "2d1602eb09e8d1addafa3e3c47a18b6c5d3fc0ef106866e0921455b529168a09",
+  "exe_size": 33616384,
+  "full_release_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/tag/v2.2.5",
+  "notes": "1. 更新后点击「立即重启」改为瞬时关闭卡片并隐藏主窗，后台无阻塞拉起新进程\n2. 彻底修复关闭「防截屏/防录屏」（录屏穿透模式）时的 DWM 高刷截屏自污染竞态\n3. 详细扫描确认详情弹窗打开后改为直接按 Esc 秒关弹窗，免除跨屏点击右上角 ×\n4. 新增仓库左侧分类切换与页面内容变动实时检测，切换仓库分类自动触发重新扫描\n5. 按 Stitch 黑曜石规范重构物品双层分类筛选托盘、已识别卡片与待入库无缝详细字段页\n6. 升级 0.25px 亚像素相位切分、物理消色差 Alpha 去混色与「尺寸×品质色×形近混淆权重×图标特征」闭集多模态识别"
 }
