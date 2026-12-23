@@ -1,9 +1,9 @@
 {
-  "version": "2.2.6",
+  "version": "2.2.7",
   "min_runtime_version": 1,
-  "exe_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/download/v2.2.6/DeltaForceAutoSale.exe",
-  "exe_sha256": "cc106231baa14189fb02f3e73a9e5457c1d621786103d937d1415070da12955d",
-  "exe_size": 33643520,
-  "full_release_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/tag/v2.2.6",
-  "notes": "\n\n【新特性】\n1. 物品页「类型」改为点击展开平铺面板，含筛选搜索条与最近 5 个使用分类\n2. 本次扫描「已识别」项展开后支持直接编辑品级、全名与分类\n\n【优化】\n1. 物品页搜索栏默认收起为小放大镜按钮（支持 Ctrl+F 展开 / 空词 Esc 收起）\n2. 详细扫描结果贴图层统一显示短名下方可点击「+保护 / 已保护」按钮，并与保护名单实时双向同步\n3. 复用预处理标题字带并按核心数自适应 ONNX 线程数（2..=4），兼顾低配机稳定性\n\n【Bug修复】\n1. 入库或一键存入模板库后，物品立即从「待入库」列表移除，不再保留已入库占位卡片\n2. 彻底移除鼠标滚轮触发自动重扫逻辑（滚轮仅清空错位旧框与中断进行中扫描）\n3. 校准右键菜单暗行与绿色「上架」按钮检测阈值，修复右键不点出售与绿按钮误判「无法上架，已滞留」\n4. 自动清理与重扫带前导竖线(|)的旧分类脏数据"
+  "exe_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/download/v2.2.7/DeltaForceAutoSale.exe",
+  "exe_sha256": "e351af5abed420bb1d14d147588cfac730d03365ec1d92fd38fe45ead8a4b485",
+  "exe_size": 33693184,
+  "full_release_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/tag/v2.2.7",
+  "notes": "\n\n【新特性】\n1. 出售顺序升级为严格按真实网格排「从上到下、从左到右」依次执行\n2. 交易行上架智能对比滑块行「出售数量: cur/total」：数量为 1（如 1/1）不点滑块直接上架，数量大于 1（如 1/3）自动点滑块全卖\n\n【优化】\n1. 同批次同名物品决策缓存（同时关联仓库短名与面板全名）：特勤处与拍卖行均免除后续同名格重复右键读价\n2. 右键菜单水平自动吸附 + 单行极速识别（跳过 2D 全图检测回退），最右列偏移菜单识别耗时从数秒降至约 40~55ms\n\n【Bug修复】\n1. 修复页末批量出售未在「出售确认」弹窗等待并点击绿色「出售」按钮的问题\n2. 修复最右列物品右键菜单位置偏移时偶发卡顿 5~10 秒的问题\n3. 修复仓库单格显示「x 1」导致多件同名非堆叠物品上架漏点数量滑块的问题"
 }
