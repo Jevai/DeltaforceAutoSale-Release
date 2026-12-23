@@ -1,9 +1,9 @@
 {
-  "version": "2.2.5",
+  "version": "2.2.6",
   "min_runtime_version": 1,
-  "exe_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/download/v2.2.5/DeltaForceAutoSale.exe",
-  "exe_sha256": "2d1602eb09e8d1addafa3e3c47a18b6c5d3fc0ef106866e0921455b529168a09",
-  "exe_size": 33616384,
-  "full_release_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/tag/v2.2.5",
-  "notes": "1. 更新后点击「立即重启」改为瞬时关闭卡片并隐藏主窗，后台无阻塞拉起新进程\n2. 彻底修复关闭「防截屏/防录屏」（录屏穿透模式）时的 DWM 高刷截屏自污染竞态\n3. 详细扫描确认详情弹窗打开后改为直接按 Esc 秒关弹窗，免除跨屏点击右上角 ×\n4. 新增仓库左侧分类切换与页面内容变动实时检测，切换仓库分类自动触发重新扫描\n5. 按 Stitch 黑曜石规范重构物品双层分类筛选托盘、已识别卡片与待入库无缝详细字段页\n6. 升级 0.25px 亚像素相位切分、物理消色差 Alpha 去混色与「尺寸×品质色×形近混淆权重×图标特征」闭集多模态识别"
+  "exe_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/download/v2.2.6/DeltaForceAutoSale.exe",
+  "exe_sha256": "cc106231baa14189fb02f3e73a9e5457c1d621786103d937d1415070da12955d",
+  "exe_size": 33643520,
+  "full_release_url": "https://github.com/Jevai/DeltaforceAutoSale-Release/releases/tag/v2.2.6",
+  "notes": "1. 入库或一键存入模板库后，物品立即从「待入库」列表移除，不再保留已入库占位卡片\n2. 物品页搜索栏默认收起为小放大镜按钮（支持 Ctrl+F 展开）；「类型」改为点击展开平铺面板，含筛选搜索条与最近 5 个使用分类\n3. 详细扫描结果贴图层统一显示短名下方可点击「+保护 / 已保护」按钮，并与保护名单实时双向同步\n4. 本次扫描「已识别」项展开后支持直接编辑品级、全名与分类，并自动清理与重扫带前导竖线(|)的旧分类脏数据\n5. 彻底移除鼠标滚轮触发自动重扫逻辑（滚轮仅清空错位旧框与中断进行中扫描）\n6. 校准右键菜单暗行与绿色「上架」按钮检测阈值，修复右键不点出售与绿按钮误判「无法上架」；复用标题字带并按核心数自适应 ONNX 线程数，兼顾低配机稳定性"
 }
